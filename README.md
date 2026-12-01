@@ -1,52 +1,24 @@
-<img src="./assets/arasaka-tower.png" width="50%" height="1080" align="right" alt="Arasaka Tower">
+# Yt4aZaveta
 
-<pre>
-ARASAKA SYSTEMS DIVISION
-PERSONNEL RECORD // YT4AZAVETA
-STATUS: ACTIVE
-CLEARANCE: OPERATIONAL
-</pre>
+Hi! I work with infrastructure, automation, and troubleshooting.
 
-### Yt4aZaveta
+I spend most of my time on Linux and cloud infrastructure: deploying services, monitoring them, fixing issues, and making backups work. I also use AI tools when working on code and investigating problems.
 
-**Infrastructure. Automation. AI-assisted systems repair.**
+### Stack
 
-I design, harden, and repair technical systems.
+- **Infrastructure:** Linux, Kubernetes, cloud environments, OpenWrt
+- **Automation and tools:** Shell, Terraform, Ansible, MCP, Codex
+- **Monitoring and backups:** Prometheus, OpenMetrics, Nextcloud, S3-compatible storage
+- **Networking and security:** SSH, AmneziaWG, SOPS
 
-Infrastructure, networking, developer tooling, encrypted configuration,
-cloud services, backups, monitoring, and autonomous workflows.
+### Projects
 
-I use AI to interrogate failures, accelerate implementation,
-and return unstable systems to controlled operation.
+- [nextcloud-files-backup](https://github.com/Yt4aZaveta/nextcloud-files-backup) — backups for Nextcloud files to S3-compatible storage, with verification and snapshots.
+- [usermetrics](https://github.com/Yt4aZaveta/usermetrics) — per-user metrics for Nextcloud.
+- [zed-sops](https://github.com/Yt4aZaveta/zed-sops) — SOPS support for Zed.
+- [podkop-awg-failover](https://github.com/Yt4aZaveta/podkop-awg-failover) — AmneziaWG failover for OpenWrt and Podkop.
 
-**Build. Harden. Automate. Repair.**
+### Contact
 
-<pre>
-SYSTEMS    macOS • Linux • OpenWrt • Cloud
-OPERATIONS Infrastructure • Networking • Reliability
-TOOLS      Terminals • MCP • Codex • Automation
-SECURITY   Encrypted configuration • Backups • Access control
-METHOD     Diagnose → Control → Deploy → Verify
-</pre>
-
-### SELECTED SYSTEMS
-
-- [zed-sops](https://github.com/Yt4aZaveta/zed-sops)  
-  Secure SOPS configuration handling for Zed.  
-  Plaintext exposure controlled. Encryption preserved.
-
-- [podkop-awg-failover](https://github.com/Yt4aZaveta/podkop-awg-failover)  
-  Automated AmneziaWG failover for OpenWrt and Podkop.  
-  Connectivity verified at the traffic layer.
-
----
-
-<pre>
-ARASAKA INTERNAL DIRECTIVE:
-If it fails, identify the failure.
-If it is fragile, harden it.
-If it is manual, automate it.
-If it is complex, give it to AI — then verify everything.
-</pre>
-
-<!-- Profile repository: Yt4aZaveta/Yt4aZaveta -->
+- Telegram: [@YtkaZaveta](https://t.me/YtkaZaveta)
+- Email: [git-public@yt4azaveta.ru](mailto:git-public@yt4azaveta.ru)
