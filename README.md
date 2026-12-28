@@ -13,7 +13,6 @@ I spend most of my time on Linux and cloud infrastructure: deploying services, m
 
 ### Projects
 
-- [nextcloud-files-backup](https://github.com/Yt4aZaveta/nextcloud-files-backup) — backups for Nextcloud files to S3-compatible storage, with verification and snapshots.
 - [usermetrics](https://github.com/Yt4aZaveta/usermetrics) — per-user metrics for Nextcloud.
 - [zed-sops](https://github.com/Yt4aZaveta/zed-sops) — SOPS support for Zed.
 - [podkop-awg-failover](https://github.com/Yt4aZaveta/podkop-awg-failover) — AmneziaWG failover for OpenWrt and Podkop.
